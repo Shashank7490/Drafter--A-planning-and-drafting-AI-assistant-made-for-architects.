@@ -5,12 +5,12 @@ Describe a plot and a brief in plain English. Drafter drafts several dimensioned
 
 ## What it does
 
-- **Multi-storey plans** with a stair stacked over the same spot on every floor, and a hall corridor upstairs so every room is reachable.
-- **Irregular plots**: per-edge setbacks on any polygon, with the building footprint fitted inside.
-- **Drafting detail**: wall thickness, door swings, windows, kitchen counters and appliances, bathroom fixtures, rear garden door, dimensions, scale bar, and a dashed circulation path.
-- **Rule checks** on every plan: minimum room areas and widths, proportions, light and ventilation, street-facing entry, circulation, requested adjacencies, hygiene. Failures are shown on the sheet.
-- **Model picker** for free local models served by Ollama (Qwen3, Llama 3, Gemma 3, Mistral), all with identical instructions, for side-by-side comparison.
-- Pencil-sketch intro and a drafting-board UI with floor tabs and SVG download.
+- Can draft plans for single/multi-storey buildings of any kind: residential, commercial and purpose built.
+- Can deal with many kinds of irregular plots, per-edge setbacks on any polygon with the building footprint fitted inside.
+- Built to pay attention to details wall thickness, door swings, windows, kitchen counters and appliances, bathroom fixtures, dimensions, scale bar, and a dashed circulation path.
+- Integrated rule checks on every plan that checks for minimum room areas and widths, proportions, light and ventilation, street-facing entry, circulation, requested adjacencies, hygiene. Failures are shown on the sheet.
+- In built model picker for free local models served by Ollama (Qwen3, Llama 3, Gemma 3, Mistral), all with identical instructions, for side-by-side comparison.
+- Custom built software and UI and also the ability to quickly download plans in SVG format.
 
 ## How it works
 
