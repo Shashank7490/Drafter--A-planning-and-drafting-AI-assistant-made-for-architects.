@@ -2,9 +2,6 @@
 
 Describe a plot and a brief in plain English. Drafter drafts several dimensioned 2D floor plans, including multi-storey homes on irregular plots, and lets you compare local LLMs side by side.
 
-![Site plan](docs/site-plan.png)
-![Ground floor](docs/ground-floor.png)
-![First floor](docs/first-floor.png)
 
 ## What it does
 
