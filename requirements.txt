@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pydantic>=2
+langchain>=1.0
+langchain-ollama
+langchain-chroma
+langchain-huggingface
+sentence-transformers
+shapely

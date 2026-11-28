@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Drafter - AI architectural planning</title>
+<meta name="description" content="Describe a plot and a brief. Drafter drafts dimensioned floor plans you can compare and download.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M4 6h24v20H4zM4 16h12M16 16v10' fill='none' stroke='%23d1495b' stroke-width='2.5'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Architects+Daughter&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body class="intro-on">
+<noscript><p style="padding:2rem">Drafter needs JavaScript.</p></noscript>
+
+<div id="intro" aria-hidden="true">
+  <div class="page">
+    <svg viewBox="0 0 900 420" role="img" aria-label="Drafter">
+      <defs>
+        <filter id="rough"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="2" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="3"/></filter>
+        <mask id="wipe"><rect class="wipe" x="0" y="0" width="900" height="420" fill="#fff"/></mask>
+      </defs>
+      <g filter="url(#rough)">
+        <path class="ln" pathLength="1" style="--d:.1s" d="M40 172H860"/>
+        <path class="ln" pathLength="1" style="--d:.4s" d="M40 292H860"/>
+        <path class="ln" pathLength="1" style="--d:.7s" d="M150 150V320M750 150V320"/>
+        <g mask="url(#wipe)"><text class="ink hand" x="450" y="292" text-anchor="middle">Drafter</text></g>
+        <path class="sk" pathLength="1" style="--d:3.6s" d="M170 322C300 312 560 330 730 318"/>
+        <path class="sk" pathLength="1" style="--d:3.2s" d="M690 36H830V120H690ZM690 84H760M760 84V120M800 120A24 24 0 0 0 776 96"/>
+      </g>
+      <text class="sub hand" x="450" y="378" text-anchor="middle">plans, drafted from a conversation</text>
+    </svg>
+    <button class="enter hand" id="enter" type="button">enter the studio &rarr;</button>
+  </div>
+</div>
+
+<div id="app">
+  <header class="top">
+    <a class="brand hand" href="/"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M4 6h24v20H4zM4 16h12M16 16v10M22 26v-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/></svg>Drafter</a>
+    <label class="pick"><span>Model</span><select id="model" aria-label="Language model"></select></label>
+  </header>
+  <div class="work">
+    <section class="brief">
+      <div id="log" aria-live="polite"><div class="m a hand">Tell me about the plot and what you want to build. Sizes in metres, floors, rooms, anything that matters.</div></div>
+      <div class="chips" id="chips"></div>
+      <form id="f"><textarea id="q" rows="3" placeholder="e.g. 12 x 18 m plot, street on the south, 3-bedroom family home" required></textarea><button id="go">Draft plans</button></form>
+      <div id="hint"></div>
+    </section>
+    <main id="board"><p id="empty" class="hand">Your plans will be pinned here.</p></main>
+  </div>
+</div>
+<script src="/app.js"></script>
+</body>
+</html>
